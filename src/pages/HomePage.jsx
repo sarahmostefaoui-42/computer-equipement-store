@@ -1,7 +1,7 @@
 import React from "react";
 import { Menu, User } from "lucide-react";
 
-function HomePage() {
+function HomePage({ onNavigateToPrinters }) {
   return (
     <div className="bg-[#f8f5f9] min-h-screen font-sans">
       {/* Header */}
@@ -77,8 +77,11 @@ function HomePage() {
             </p>
           </div>
 
-          {/* Card 4 */}
-          <div className="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center justify-center transition transform hover:scale-105">
+          {/* Card 4 - الطابعات */}
+          <div 
+            className="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center justify-center transition transform hover:scale-105 cursor-pointer"
+            onClick={onNavigateToPrinters}
+          >
             <img
               src="/printer.png"
               alt="Les imprimantes"
